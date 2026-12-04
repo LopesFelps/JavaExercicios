@@ -8,8 +8,9 @@ public class Lista {
 		
 		ArrayList<Usuario> lista = new ArrayList<Usuario>();
 		
+		//Tem duas formas de adicionar um elemento na lista
 		Usuario u1 = new Usuario("Ana");
-		lista.add(u1);
+		lista.add(u1); 
 		
 		lista.add(new Usuario("Carlos"));
 		lista.add(new Usuario("Lia"));
