@@ -4,7 +4,7 @@ public class DataTeste {
 
 	public static void main(String[] args) {
 		
-		Data date1 = new Data(24, 01, 2006);
+		Data date1 = new Data(24, 01, 2006); // Passo os parametros na chamada do objeto
 		
 		
 		var date2 = new Data();

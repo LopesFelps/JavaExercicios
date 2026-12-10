@@ -6,7 +6,7 @@ public class Motor {
 	boolean ligado = false;
 	double fatorInjecao = 1;
 	
-	Motor(Carro carro){
+	Motor(Carro carro){ // Construtor
 		this.carro = carro;
 	}
 	

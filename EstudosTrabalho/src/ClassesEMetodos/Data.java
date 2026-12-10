@@ -6,7 +6,7 @@ public class Data {
 	int mes;
 	int ano;
 	
-	Data (int diaInicial, int mesInicial, int anoInicial) {
+	Data (int diaInicial, int mesInicial, int anoInicial) { // Construtor
 		dia = diaInicial;
 		mes = mesInicial;
 		ano = anoInicial;

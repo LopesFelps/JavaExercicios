@@ -30,7 +30,7 @@ public class ValorVsReferencia {
 
 	}
 
-	static void voltarDataParaValorPadrao(Data d) {
+	static void voltarDataParaValorPadrao(Data d) { // metodo
 		d.dia = 1;
 		d.mes = 1;
 		d.ano = 1970;

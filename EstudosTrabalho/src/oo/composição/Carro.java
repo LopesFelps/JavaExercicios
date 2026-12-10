@@ -3,11 +3,11 @@ package oo.composição;
 public class Carro {
 
 	Motor motor;
-	Carro(){
+	Carro(){ //Isto é um construtor
 		this.motor = new Motor(this);
 	}
 	
-	void acelerar() {
+	void acelerar() { // Metodo
 		if(motor.fatorInjecao < 2.6) {
 			motor.fatorInjecao += 0.4;			
 		}
